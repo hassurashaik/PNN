@@ -1,5 +1,9 @@
-matplotlib==3.0.3
-soundfile==0.10.3.post1
-librosa==0.6.3
-torch==1.0.1.post2
-torchlibrosa==0.0.4
+torch>=2.0
+torchaudio>=2.0
+numpy
+scipy
+soundfile>=0.12
+librosa>=0.10
+matplotlib>=3.7
+tqdm
+torchlibrosa>=0.1.0
