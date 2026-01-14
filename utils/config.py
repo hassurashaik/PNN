@@ -29,4 +29,5 @@ ix_to_lb = {i: label for i, label in enumerate(labels)}
 # PATHS (update if needed)
 # ==============================
 
-dataset_dir = r"C:\Users\Shaik\OneDrive\Desktop\PNN\UrbanSound8K_by_class"
+dataset_dir = "/content/drive/MyDrive/UrbanSound8K_by_class"
+
